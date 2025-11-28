@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+*.lock
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Audio files (large)
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+
+# Model files (large)
+*.pth
+*.pt
+*.onnx
+*.h5
+*.pb
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Backend specific
+backend/audio/
+backend/__pycache__/
+backend/venv/
+
+# AI Model files (too large for git)
+AI Model/__pycache__/
+AI Model/audio_files/
+AI Model/combined_data/
+AI Model/feature_outputs/
+AI Model/transcriptions/
+AI Model/pytorch_env/
+AI Model/onnx_env/
+AI Model/*.pth
+AI Model/*.pt
+AI Model/*.onnx
+
+# Keep model directory structure but ignore large files
+!AI Model/
+!AI Model/*.py
+
